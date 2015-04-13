@@ -4,4 +4,4 @@
 
 [Вся информация с Google Code](https://github.com/AMM-VSU/copter-vsu/tree/master/wiki)
 
-[Ссылка на Google Code (пока не закрыли)](https://code.google.com/p/copter-vsu/)
+[Ссылка на Google Code (пока не закрыли)](https://code.google.com/p/copter-vsu/w/list)
