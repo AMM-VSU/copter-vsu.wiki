@@ -1,5 +1,7 @@
 [Ссылка на магазин](http://www.banggood.com/2Pcs-HC-SR04-Ultrasonic-Ranging-Sensor-Ultrasonic-Module-For-Arduino-p-943141.html)
 
+[Ultrasonic Ranging Module HC-SR04 Datasheet](http://www.micropik.com/PDF/HCSR04.pdf) 
+
 Working Voltage : 5V(DC)
 
 Static Current: Less than 2mA
