@@ -2,6 +2,8 @@
 
 [Ultrasonic Ranging Module HC-SR04 Datasheet](http://www.micropik.com/PDF/HCSR04.pdf) 
 
+[Пример работы с сонаром NewPing library](http://playground.arduino.cc/Code/NewPing)
+
 Working Voltage : 5V(DC)
 
 Static Current: Less than 2mA
