@@ -1,1 +1,1 @@
-http://www.eyeboxfpv.com/ - шлем FPV
+http://www.eyeboxfpv.com/ - шлем eYeboxfpV
